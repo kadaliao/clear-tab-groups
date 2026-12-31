@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "清空标签组",
+  "version": "1.0.0",
+  "description": "点一下图标，关闭所有窗口里的全部标签组（连同组里的标签页）。",
+  "minimum_chrome_version": "88",
+  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "action": {
+    "default_title": "删除所有标签组（连同标签页）",
+    "default_icon": { "16": "icons/16.png", "32": "icons/32.png" }
+  },
+  "background": { "service_worker": "background.js" }
+}
